@@ -6,28 +6,30 @@
 
 ### **Class Id**: 41
 
+### **Mail Id**: srtwr@mail.umkc.edu
+
 ### Member 2:
 
 ### **Name** : Veeresh M Thotigar
  
 ### **Class ID**: 53
 
-### **Mail Id**: srtwr@mail.umkc.edu
+### **Mail Id**: vmt9mm@mail.umkc.edu
 
 ### **Professor**: Yug Yung Lee
 
 ### **Course**: CS5551-Advanced Software Engineering
 
 
-###  Login and register page.
+##  Login and register page.
 
-The very first thing is to initiate the angular JS app and creating the routes for login, register and home page.
+The very first thing is to initiate the angular JS app and creating the routes for login, register, and home page.
 
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/logic1.PNG)
 
-Created the log in and register page along oauth social login via facebook.
+Created the login and register page along OAuth social login via facebook.
 
-Fisrt we have created the login page and register page which looks like,
+First, we have created the login page and register page which looks like,
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/login.PNG)
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/register.PNG)
 
@@ -35,22 +37,22 @@ then wrote the logic to save the details in HTML5 local storage and the logic is
 
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/logic2.PNG)
 
-the below screen shot illustrates the user details stored in the local storage after successful registration.
+the below screenshot illustrates the user details stored in the local storage after successful registration.
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/localStorage.PNG)
 
-For OAUTH FB sign in, we created the app in developer.facebook.com like this,
+For OAuth FB sign in, we created the app in developer.facebook.com like this,
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/fbSetup1.PNG)
 
-then we added the below logic in our app to include oauth javascript SDK and logic to facebook login.
+then we added the below logic in our app to include OAuth javascript SDK and logic to facebook login.
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/fbsetupLogic1.PNG)
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/fbsetupLogic2.PNG)
 
-And clicking on login with facebook button a pop up dialog appears like below,
+And clicking on login with facebook button a pop-up dialog appears like below,
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/fbLogin1.PNG)
 
 2.Created source and document folders under **CS5551_WebKrakers_LabAssignments** repository
 
-Invited the lab partner as collaborator and created the 3 iteration, 5 issues with 9 story points.
+Invited the lab partner as the collaborator and created the 3 iterations, 5 issues with 9 story points.
 
 ### Iteration 1 : 
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/Iteration%201.PNG)
