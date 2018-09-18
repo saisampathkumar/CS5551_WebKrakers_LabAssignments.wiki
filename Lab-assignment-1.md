@@ -2,19 +2,19 @@
 
 ### Member 1:
 
-### **Name**: Sai Sampath Kumar Raigiri
+**Name**: Sai Sampath Kumar Raigiri
 
-### **Class Id**: 41
+**Class Id**: 41
 
-### **Mail Id**: srtwr@mail.umkc.edu
+**Mail Id**: srtwr@mail.umkc.edu
 
 ### Member 2:
 
-### **Name** : Veeresh M Thotigar
+**Name** : Veeresh M Thotigar
  
-### **Class ID**: 53
+**Class ID**: 53
 
-### **Mail Id**: vmt9mm@mail.umkc.edu
+**Mail Id**: vmt9mm@mail.umkc.edu
 
 ### **Professor**: Yug Yung Lee
 
