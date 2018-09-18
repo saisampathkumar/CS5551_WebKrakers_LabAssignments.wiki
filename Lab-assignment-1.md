@@ -9,6 +9,7 @@
 ## 1. Login and register page.
 
 The very first thing is to initiate the angular JS app and creating the routes for login, register and home page.
+
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/logic1.PNG)
 
 Created the log in and register page along oauth social login via facebook.
@@ -18,6 +19,7 @@ Fisrt we have created the login page and register page which looks like,
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/register.PNG)
 
 then wrote the logic to save the details in HTML5 local storage and the logic is,
+
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/logic2.PNG)
 
 the below screen shot illustrates the user details stored in the local storage after successful registration.
@@ -41,10 +43,10 @@ Invited the lab partner as collaborator and created the 3 iteration, 5 issues wi
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/Iteration%201.PNG)
 
 ### Iteration 2 : 
-(https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/Iteration%202.PNG)
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/Iteration%202.PNG)
 
 ### Iteration 3 : 
-(https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/Iteration%203.PNG)
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/Iteration%203.PNG)
 
 ### Burndown chart :
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/board.PNG)
