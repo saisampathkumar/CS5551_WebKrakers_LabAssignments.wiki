@@ -6,7 +6,7 @@
 
 * **Lab-Id   : 1-2**
 
-## 1. Login and register page.
+###  Login and register page.
 
 The very first thing is to initiate the angular JS app and creating the routes for login, register and home page.
 
@@ -56,3 +56,9 @@ Invited the lab partner as collaborator and created the 3 iteration, 5 issues wi
 
 ### Class diagram for school library :
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/library.png)
+
+### References :
+1. https://developers.facebook.com/apps/
+2. https://developers.google.com/
+3. https://www.w3schools.com/
+4. https://docs.angularjs.org/api
