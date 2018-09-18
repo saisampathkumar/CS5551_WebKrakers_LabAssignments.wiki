@@ -61,6 +61,8 @@ And clicking on login with facebook button a pop-up dialog appears like below,
 
 We have created a container to show the logged in username top right corner for both normal and Facebook SignIn and also created the Logout button to allow the user to sign out from the application. 
 
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/Home_Page.png)
+
 We have searched for the knowledge graph API and found google knowledge graph API. Created a Google developer account to create the API key to access the API and enabled the knowledge graph API to use In our project.
 
 Later we have written a logic in the home page (home_controller) to make an Ajax call for the Google Knowledge Service API. From the input tag, we bound the searched text to the above API URL, the retrieved results are as shown below picture. 
