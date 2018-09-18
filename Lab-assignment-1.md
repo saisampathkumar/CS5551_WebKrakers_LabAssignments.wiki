@@ -50,11 +50,31 @@ then we added the below logic in our app to include OAuth javascript SDK and log
 And clicking on login with facebook button a pop-up dialog appears like below,
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/fbLogin1.PNG)
 
-2.Created source and document folders under **CS5551_WebKrakers_LabAssignments** repository
+## Home Page
+
+We have created a container to show the logged in username top right corner for both normal and Facebook SignIn and also created the Logout button to allow the user to signout from application. 
+
+We have searched for the knowledge graph API and found google knowledge graph API. Created a Google developer account to create the API key to access the API and enabled the knowledge graph API to use In our project.
+
+Later we have written a logic in the home page (home_controller) to make an Ajax call for the Google Knowledge Service API. From the input tag, we bound the searched text to the above API URL, the retrieved results are as shown below picture. 
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/Item%201%20details.png)
+
+## About and Contact Pages:
+
+
+
+
+## Quality Check:
+
+We have checked quality of our code in jslint tool at very first we found several warnings which we have fixed in the later. 
+
+## GitHub Repository:
+
+Created source and document folders under **CS5551_WebKrakers_LabAssignments** repository
 
 Invited the lab partner as the collaborator and created the 3 iterations, 5 issues with 9 story points.
 
-### Iteration 1 : 
+## Iteration 1 : 
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/Iteration%201.PNG)
 
 ### Iteration 2 : 
