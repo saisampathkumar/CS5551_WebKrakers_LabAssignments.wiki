@@ -90,24 +90,30 @@ Created source and document folders under **CS5551_WebKrakers_LabAssignments** r
 Invited the lab partner as the collaborator and created the 3 iterations, 5 issues with 9 story points.
 
 ## Iteration 1 : 
+
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/Iteration%201.PNG)
 
-### Iteration 2 : 
+## Iteration 2 : 
+
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/Iteration%202.PNG)
 
-### Iteration 3 : 
+## Iteration 3 : 
+
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/Iteration%203.PNG)
 
-### Burndown chart :
+## Burndown chart :
+
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/board.PNG)
 
-### Contribution chart :
+## Contribution chart :
+
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/contribution%20chart.PNG)
 
-### Class diagram for school library :
+## Class diagram for school library :
+
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/library.png)
 
-### References :
+## References :
 1. https://developers.facebook.com/apps/
 2. https://developers.google.com/
 3. https://www.w3schools.com/
