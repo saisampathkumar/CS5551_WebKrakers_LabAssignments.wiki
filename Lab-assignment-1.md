@@ -1,10 +1,16 @@
-**submitted by :**
-* **Member 1 : Sai Sampath Kumar**
-* **class id : 41**
-* **Member 2 : Veeresha M Thotigar**
-* **class id : 53**
+### **Name**: Sai Sampath Kumar Raigiri
 
-* **Lab-Id   : 1-2**
+### **Class Id**: 41
+
+### **Mail Id**: srtwr@mail.umkc.edu
+
+### **Professor**: Yug Yung Lee
+
+### **Course**: CS5551-Advanced Software Engineering
+
+## Team Details:
+* Sai Sampath Kumar Raigiri : Class ID 41
+* Veeresh Thotigar : Class ID 53
 
 ###  Login and register page.
 
