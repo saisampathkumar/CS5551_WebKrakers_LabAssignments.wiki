@@ -1,6 +1,16 @@
+## Team Details:
+
+### Member 1:
+
 ### **Name**: Sai Sampath Kumar Raigiri
 
 ### **Class Id**: 41
+
+### Member 2:
+
+### **Name** : Veeresh M Thotigar
+ 
+### **Class ID**: 53
 
 ### **Mail Id**: srtwr@mail.umkc.edu
 
@@ -8,9 +18,6 @@
 
 ### **Course**: CS5551-Advanced Software Engineering
 
-## Team Details:
-* Sai Sampath Kumar Raigiri : Class ID 41
-* Veeresh Thotigar : Class ID 53
 
 ###  Login and register page.
 
