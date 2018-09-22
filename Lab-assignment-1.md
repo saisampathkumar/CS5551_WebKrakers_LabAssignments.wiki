@@ -113,6 +113,10 @@ Invited the lab partner as the collaborator and created the 3 iterations, 5 issu
 
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_1/documentation/library.png)
 
+## Video Link:
+
+https://www.youtube.com/watch?v=cGn3alpwZvU&t=1s
+
 ## References :
 1. https://developers.facebook.com/apps/
 2. https://developers.google.com/
