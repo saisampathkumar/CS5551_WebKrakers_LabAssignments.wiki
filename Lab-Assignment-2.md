@@ -127,17 +127,38 @@ The Following pictures describe the code which toggles the flashlight.
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/switching%20the%20flashlight.PNG)
 
 # Part 2 Hybrid Application:
+Created an IOnic application using tabs boiler plate.
+Below is how app.module.ts looks
+![module](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Hybrid%20Application/one.PNG)
 
-### Assignment Objective:
+tabs.html looks like this,
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Hybrid%20Application/two.PNG)
 
 1. Create an ionic App with at least two API features used in it.
+  * Used api.foursquare to get comments
+   ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Hybrid%20Application/three.PNG)
+  * Used Google text identification.
+   ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Hybrid%20Application/four.PNG)
 
 2. To write At least three unit-test cases depending on our application.
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Hybrid%20Application/Home%20Page%203%20Test%20Cases%20Code%201.PNG)
+
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Hybrid%20Application/Home%20Page%203%20Test%20Cases%20Code%202.PNG)
+
+Output
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Hybrid%20Application/Karma%20Executed%20Output.PNG)
 
 3. To use one of the Cordova plugins. 
+   Used barcode plugin,
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Hybrid%20Application/five.PNG)
 
 ## Video Links:
 
+### Ionic demonstration :
+
+https://youtu.be/HiamnNYFhzk
+
+### Android demonstration :
 1. Code Explanation:
 
 
