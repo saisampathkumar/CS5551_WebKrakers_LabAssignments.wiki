@@ -58,6 +58,74 @@ We have created the following activities in the application
 4. FlashLightActivity
 5. CameraActivity
 
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Login%20Page.png" height="640px" width="360px">
+### Login Activity:
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Login%20Page.png" height="640px" width="360px">
+
+### Home Activity:
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Home%20Page.png" height="640px" width="360px">
+
+### Registration Activity:
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Registration%20Page.png" height="640px" width="360px">
+
+### Camera Activity:
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Camera%20Page.png" height="640px" width="360px">
+
+### TorchLight Activity:
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Torch%20Light%20Page.png" height="640px" width="360px">
+
+## Application Development:
+
+### Login Activity:
+
+By including the FireBase Authentication packages provided by the FireBase we have used signWithEmailAndPassword method to login in to the application by checking the credentials present in the database using if condition.
+
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Login%20Authentication.PNG)
+
+### Registration Activity:
+
+Similarly we have used createUserWithEmailAndPassword method from the Authentication Packages to register the user into the Application.
+
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Registration%20Authentication.PNG)
+
+The following picture represents the number of users registered into teh application.
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Users%20Registered.PNG" width="640px" height="360px">
+
+### Home Activity:
+
+We have used Intent method available in the android content Package to navigate/redirect from one activity to another activity.
+
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Intent%20Method%20to%20redirect%20from%20one%20activity%20to%20another.PNG)
+
+### Camera Actvity:
+
+The main feature of this application to detect text from the image and display it.
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Image%20to%20text%20Converter%20page.png" height="640px" width="360px">
+
+We have created a method named textDetect to detect the text present in the image using FireBaseVisionImage class which are present in the FireBaseVision Package.
+
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Text%20Detector.PNG)
+
+similarly we have created a method named processText to processed text and output the text using Toast.
+
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Text%20Generator.PNG) 
+
+### Torch Activity:
+
+The Second most feature we have created in this application is to use the torch light feature of the Smart phone and switch it ON and OFF. The following picture describes the code which checks the availability of the FlashLight in the device.
+
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/checking%20the%20Availability%20of%20flash%20and%20status%20of%20toggle%20button.PNG)
+
+The Following pictures describes the code which toggles the flashlight.
+
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/switching%20the%20flashlight.PNG)
+
+
+
+
