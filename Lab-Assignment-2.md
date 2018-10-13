@@ -170,3 +170,10 @@ https://www.youtube.com/watch?v=_jinUsbB944
 3. Execution of torch in Android Application:
 
 https://www.youtube.com/watch?v=2nIxp4EeWgY
+
+
+## References :
+
+https://developers.google.com/
+
+https://ionicframework.com/docs/
