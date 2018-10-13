@@ -136,3 +136,16 @@ The Following pictures describe the code which toggles the flashlight.
 
 3. To use one of the Cordova plugins. 
 
+## Video Links:
+
+1. Code Explanation:
+
+
+
+2. Execution of Android Application:
+
+https://www.youtube.com/watch?v=_jinUsbB944
+
+3. Execution of torch in Android Application:
+
+https://www.youtube.com/watch?v=2nIxp4EeWgY
