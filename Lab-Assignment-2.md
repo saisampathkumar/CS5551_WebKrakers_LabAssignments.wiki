@@ -44,7 +44,7 @@ We have added the dependencies provided by the FireBase website in the Project B
 
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Updating%20the%20dependencies%20in%20project%20build%20gradle%20file.PNG)
 
-Later on we added Google FireBase Packages and Plugins to the App Build Gradle file of the Application.
+Later on, we added Google FireBase Packages and Plugins to the App Build Gradle file of the Application.
 
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Added%20Packages%20and%20Google%20plugins%20in%20Build%20App%20file.PNG)
 
@@ -82,27 +82,27 @@ We have created the following activities in the application
 
 ### Login Activity:
 
-By including the FireBase Authentication packages provided by the FireBase we have used signWithEmailAndPassword method to login in to the application by checking the credentials present in the database using if condition.
+By including the FireBase Authentication packages provided by the FireBase we have used signWithEmailAndPassword method to login into the application by checking the credentials present in the database using if condition.
 
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Login%20Authentication.PNG)
 
 ### Registration Activity:
 
-Similarly we have used createUserWithEmailAndPassword method from the Authentication Packages to register the user into the Application.
+Similarly, we have used the createUserWithEmailAndPassword method from the Authentication Packages to register the user into the Application.
 
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Registration%20Authentication.PNG)
 
-The following picture represents the number of users registered into teh application.
+The following picture represents the number of users registered into the application.
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Users%20Registered.PNG" width="640px" height="360px">
 
 ### Home Activity:
 
-We have used Intent method available in the android content Package to navigate/redirect from one activity to another activity.
+We have used Intent method available in the Android content Package to navigate/redirect from one activity to another activity.
 
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Intent%20Method%20to%20redirect%20from%20one%20activity%20to%20another.PNG)
 
-### Camera Actvity:
+### Camera Activity:
 
 The main feature of this application to detect text from the image and display it.
 
@@ -112,20 +112,27 @@ We have created a method named textDetect to detect the text present in the imag
 
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Text%20Detector.PNG)
 
-similarly we have created a method named processText to processed text and output the text using Toast.
+similarly, we have created a method named processText to processed text and output the text using Toast.
 
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/Text%20Generator.PNG) 
 
 ### Torch Activity:
 
-The Second most feature we have created in this application is to use the torch light feature of the Smart phone and switch it ON and OFF. The following picture describes the code which checks the availability of the FlashLight in the device.
+The Second most feature we have created in this application is to use the torch light feature of the Smartphone and switch it ON and OFF. The following picture describes the code which checks the availability of the FlashLight in the device.
 
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/checking%20the%20Availability%20of%20flash%20and%20status%20of%20toggle%20button.PNG)
 
-The Following pictures describes the code which toggles the flashlight.
+The Following pictures describe the code which toggles the flashlight.
 
 ![](https://github.com/saisampathkumar/CS5551_WebKrakers_LabAssignments/blob/master/LabAssignment_2/Documentation/Android%20Application/switching%20the%20flashlight.PNG)
 
+# Part 2 Hybrid Application:
 
+### Assignment Objective:
 
+1. Create an ionic App with at least two API features used in it.
+
+2. To write At least three unit-test cases depending on our application.
+
+3. To use one of the Cordova plugins. 
 
